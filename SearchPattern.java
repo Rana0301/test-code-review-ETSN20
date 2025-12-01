@@ -6,7 +6,7 @@ import java.io.IOException;
 import java.util.Scanner;
 
 public class SearchPattern {
-     
+      
 
     public static void main(String[] args){
         Scanner scanner = new Scanner(System.in);
