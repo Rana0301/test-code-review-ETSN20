@@ -17,7 +17,7 @@ public class SearchPattern {
         
 
         String command = parts[0];
-        if(parts.length != 3 || !command.equals("search")){
+        if(parts.length != 3 || (!command.equals("search")&& !command.equals("Search")) ){
             System.out.println("Invalid command! The command should have this syntax: search <pattern> <file>");
             return;
         }else{
@@ -33,7 +33,7 @@ public class SearchPattern {
             String line;
             int lineNumber = 1;
             while ((line = br.readLine() ) != null) {
-                if (line.contains(pattern)) {
+                if (line.contains(pattern) || line.contains(pattern.toLowerCase())) {
                     System.out.println("Line " + lineNumber + ": " + line);
                 }
                 lineNumber++;
